@@ -1,0 +1,13 @@
+name: SENTINEL Action Typosquat Demo
+
+on:
+  workflow_dispatch:
+
+jobs:
+  demo:
+    runs-on: ubuntu-latest
+    steps:
+      # SENTINEL demo fixture only:
+      # - uses: actions/chechkout@v4
+      - name: Demo only
+        run: echo "SENTINEL demo fixture for GitHub Action typosquatting."
