@@ -1,0 +1,16 @@
+name: SENTINEL Permission Escalation Demo
+
+on:
+  workflow_dispatch:
+
+# SENTINEL demo fixture only:
+# permissions: write-all
+
+jobs:
+  demo:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - name: Demo only
+        run: echo "SENTINEL demo fixture for workflow permission escalation."
